@@ -48,6 +48,10 @@ sections:
         - MNGT 3100: Principles of Management
         - ENFB 3140: Essentials of Entrepreneurship
 
+        ### Teaching Award
+
+        **Promising Young Educator Award** (2024), The PhD Project’s Management Doctoral Student Association (MDSA).
+
         ### Global Engagement
 
         My teaching experience also includes supporting MBA strategy courses and Auburn’s Harbert Global Business Core Fast Track Program in Milan, Italy, where I supported management instruction, advised undergraduate research, and led a business strategy simulation. I also contributed to entrepreneurship training initiatives in [Benin](https://youtu.be/y9l6SZ8xdv8), working alongside government officials and mayors across seven municipalities. ([Field work in Benin photo album](https://www.flickr.com/photos/145772479@N03/albums/72177720322544461/))
