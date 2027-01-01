@@ -57,3 +57,26 @@ body.page-wrapper,body{font-family:Arial,Helvetica,sans-serif;background:var(--d
 .do-home .do-resources-list{list-style:none;padding-left:0}
 .do-home .do-resources-list li{margin-bottom:12px}
 @media(max-width:510px){.do-about-details{grid-template-columns:1fr;gap:20px}.do-profile .do-avatar{width:150px;height:150px}.do-degree-list li{margin-bottom:10px}.do-intro{gap:26px}}
+
+/* Compact header and responsive navigation */
+#site-header{padding:0!important;background:var(--do-paper)!important}
+#site-header .navbar{padding:4px 24px!important;min-height:56px!important}
+#site-header .nav-link{padding:6px 7px!important;line-height:1.45}
+#site-header #nav-menu{margin-right:12px!important}
+#site-header .navbar-brand{margin:0}
+.do-intro{padding-top:36px}
+.do-section{scroll-margin-top:68px}
+.preview-nav{background:var(--do-paper)!important}
+.preview-nav-inner{padding:9px 28px;gap:16px}
+.preview-links{gap:14px}
+.preview-links a{line-height:1.45;padding:6px 0}
+@media(min-width:1024px){#site-header #nav-menu>.nav-item+.nav-item{margin-inline-start:12px!important}}
+@media(max-width:1023px){#site-header .navbar{padding:4px 17px!important}#site-header #nav-menu{margin-right:0!important;padding-bottom:8px!important}}
+@media(max-width:720px){.do-intro{padding-top:24px}.preview-nav-inner{padding:8px 16px;gap:5px}.preview-links{gap:10px 13px}.preview-links a{padding:4px 0}}
+/* The HugoBlox appearance switch controls these shared colors. */
+:root.dark,:root[data-theme="dark"],:root[data-color-mode="dark"]{--do-ink:#f0f3f6;--do-muted:#bac4d0;--do-accent:#a8cee8;--do-line:#374350;--do-paper:#18212b;--do-rose:#253442;color-scheme:dark}
+body.page-wrapper,body{background:var(--do-paper)!important;color:var(--do-ink)!important}
+#site-header,.preview-nav{background:var(--do-paper)!important;border-bottom-color:var(--do-line)}
+.do-home .do-linkedin{background:#315878;color:#fff!important}
+.page-footer,.preview-foot{color:var(--do-muted)!important}
+.do-profile .do-avatar{box-shadow:0 1px 8px #0002}
