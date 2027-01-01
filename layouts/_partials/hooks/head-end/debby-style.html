@@ -1,1 +1,38 @@
-<link rel="stylesheet" href="{{ "css/debby.css" | relURL }}">
+<link rel="stylesheet" href="{{ "css/debby.css" | relURL }}?v={{ now.Unix }}">
+<script>
+(function(){
+  function init(){
+    const button=document.querySelector('#site-header .theme-toggle');
+    if(!button)return;
+    const select=document.createElement('select');
+    select.className='do-appearance';
+    select.setAttribute('aria-label','Appearance');
+    select.title='Appearance';
+    [['auto','Automatic'],['light','Light'],['dark','Dark']].forEach(function(pair){
+      const option=document.createElement('option');
+      option.value=pair[0];option.textContent=pair[1];select.appendChild(option);
+    });
+    let saved='auto';
+    try{saved=localStorage.getItem('debby-appearance')||'auto';}catch(e){}
+    select.value=['auto','light','dark'].includes(saved)?saved:'auto';
+    const media=window.matchMedia('(prefers-color-scheme: dark)');
+    function apply(){
+      const dark=select.value==='dark'||(select.value==='auto'&&media.matches);
+      document.documentElement.classList.toggle('dark',dark);
+      document.documentElement.style.colorScheme=dark?'dark':'light';
+    }
+    select.addEventListener('change',function(){
+      try{localStorage.setItem('debby-appearance',select.value);}catch(e){}
+      apply();
+    });
+    if(media.addEventListener)media.addEventListener('change',apply);
+    else if(media.addListener)media.addListener(apply);
+    button.replaceWith(select);
+    apply();
+    window.addEventListener('load',apply,{once:true});
+    document.addEventListener('hbThemeChange',function(){requestAnimationFrame(apply);});
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});
+  else init();
+})();
+</script>
