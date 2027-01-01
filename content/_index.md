@@ -56,7 +56,7 @@ sections:
     content:
       title: Resources
       text: |-
-        - [University of Georgia, Terry College of Business: Content and Textual Analysis](https://www.terry.uga.edu/contentanalysis/)
+        - [Content and Textual Analysis](https://www.terry.uga.edu/contentanalysis/)
         - [MIT OpenCourseWare: Entrepreneurship](https://ocw.mit.edu/collections/entrepreneurship/)
         - [NSF Innovation Corps (I-Corps)](https://www.nsf.gov/funding/initiatives/i-corps)
     design:
