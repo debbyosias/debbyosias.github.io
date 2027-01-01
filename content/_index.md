@@ -43,16 +43,10 @@ sections:
       text: |-
         I am interested in designing and facilitating learning experiences that help students connect knowledge to real-world action.
 
-        ### Higher Education
-
-        Auburn University
+        **Auburn University**
 
         - MNGT 3100: Principles of Management
         - ENFB 3140: Essentials of Entrepreneurship
-
-        ### Secondary Business Education
-
-        Computer applications, digital design, and digital literacy.
 
         ### Global Engagement
 
