@@ -5,23 +5,27 @@ name:
   display: Debby Osias
   given: Debby
   family: Osias
-role: Entrepreneurship Researcher & Educator
+role: Digital Learning Lab Fellow
 bio: |
   My work lies at the intersection of entrepreneurship, innovation, and learning. I am interested in how knowledge is translated into economic and societal value, particularly in under-resourced contexts.
 
-  I am a PhD candidate in Business at Auburn University's Harbert College of Business and will join the MIT Sloan School of Management as a Digital Learning Lab Fellow in January 2027. My work bridges research, education, and practice, with the goal of helping individuals and institutions move knowledge into meaningful action.
+  At MIT Sloan, I contribute to the design of digital learning experiences in entrepreneurship and management. My work bridges research, education, and practice, with the goal of helping individuals and institutions move knowledge into meaningful action.
 
 affiliations:
-  - name: MIT Sloan School of Management (joining January 2027)
+  - name: MIT Sloan School of Management
     url: https://mitsloan.mit.edu/
-  - name: Auburn University, Harbert College of Business
-    url: https://harbert.auburn.edu/
-links:
-  - icon: at-symbol
-    url: mailto:dzo0022@auburn.edu
-    label: E-mail Me
+# Add your exact LinkedIn profile URL here to activate the icon.
+linkedin: ''
 interests:
   - Entrepreneurship
   - Innovation and technology transfer
   - Entrepreneurial learning
   - Digital learning
+education:
+  - degree: PhD in Business (Entrepreneurship), in progress
+    institution: Auburn University
+  - degree: Master of Public Administration
+    institution: California State University, Long Beach
+    note: Graduate Certificate in Employer–Employee Relations
+  - degree: BS in Business Administration and Management
+    institution: Bethune-Cookman University

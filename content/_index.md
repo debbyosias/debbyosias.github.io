@@ -8,18 +8,11 @@ sections:
     id: about
     content:
       username: me
-      headings:
-        about: About
-        education: ''
-        interests: Research Interests
     design:
-      background:
-        gradient_mesh:
-          enable: false
       name:
-        size: md
+        size: xs
       avatar:
-        size: medium
+        size: small
         shape: circle
   - block: markdown
     id: research
@@ -35,13 +28,9 @@ sections:
         ### Entrepreneurial learning
 
         I investigate how learning environments and digital strategies shape entrepreneurial competencies and outcomes, with particular interest in underrepresented entrepreneurs and under-resourced settings.
-    design:
-      columns: '1'
-  - block: markdown
-    id: publications
-    content:
-      title: Selected Publications
-      text: |-
+
+        ### Selected Publication
+
         Waddingham, J. A., Osias, D., & Davis, P. E. (2025). The effect of maker entrepreneur's agency and communion language on stakeholder engagement. *Journal of Business Venturing Insights, 24*, e00569.
 
         [Read the article](https://doi.org/10.1016/j.jbvi.2025.e00569)
@@ -54,22 +43,27 @@ sections:
       text: |-
         I am interested in designing and facilitating learning experiences that help students connect knowledge to real-world action.
 
-        ### Auburn University
+        ### Higher Education
+
+        Auburn University
 
         - MNGT 3100: Principles of Management
         - ENFB 3140: Essentials of Entrepreneurship
 
-        My teaching background also includes secondary business education, digital literacy, and mathematics through Teach For America.
+        ### Secondary Business Education
+
+        Dr. Phillips High School
     design:
       columns: '1'
+  # Add a "### Global Education Experience" heading and your experiences
+  # within the Teaching text above when you are ready.
   - block: markdown
-    id: contact
+    id: resources
     content:
-      title: Contact
+      title: Resources
       text: |-
-        I welcome conversations about research, entrepreneurial learning, and opportunities for collaboration.
-
-        [Email Debby](mailto:dzo0022@auburn.edu)
+        - [MIT OpenCourseWare: Entrepreneurship](https://ocw.mit.edu/collections/entrepreneurship/)
+        - [NSF Innovation Corps (I-Corps)](https://www.nsf.gov/funding/initiatives/i-corps)
     design:
       columns: '1'
 ---
