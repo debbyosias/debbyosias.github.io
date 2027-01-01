@@ -80,3 +80,8 @@ body.page-wrapper,body{background:var(--do-paper)!important;color:var(--do-ink)!
 .do-home .do-linkedin{background:#315878;color:#fff!important}
 .page-footer,.preview-foot{color:var(--do-muted)!important}
 .do-profile .do-avatar{box-shadow:0 1px 8px #0002}
+
+.do-scripture{margin:0;padding:28px 14px 12px;text-align:center;border-top:1px solid var(--do-line);color:var(--do-muted)}
+.do-scripture blockquote{max-width:680px;margin:0 auto;padding:0;border:0;background:none;font:italic 16px/1.65 Georgia,'Times New Roman',serif;color:var(--do-muted)}
+.do-scripture blockquote p{margin:0}
+.do-scripture figcaption{font-size:13px;color:var(--do-accent);margin-top:10px}
