@@ -41,8 +41,6 @@ sections:
     content:
       title: Teaching
       text: |-
-        I am interested in designing and facilitating learning experiences that help students connect knowledge to real-world action.
-
         **Auburn University**
 
         - MNGT 3100: Principles of Management
