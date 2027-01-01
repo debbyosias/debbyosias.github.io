@@ -19,15 +19,15 @@ sections:
     content:
       title: Research
       text: |-
-        My research is organized around a central question: how do people and institutions translate knowledge into economic and societal value?
+        My research lies at the intersection of entrepreneurship, innovation, and learning. It consists of two complementary streams and draws on fieldwork, qualitative interviews, archival and web-based data, textual analysis, and quantitative methods.
 
         ### Technology transfer and academic entrepreneurship
 
-        I examine how universities communicate their connections and resources, particularly through technology transfer offices, and whether those organizational signals relate to commercialization outcomes.
+        I examine how university innovation intermediaries, particularly technology transfer offices (TTOs), use language to engage academic scientists and firms, and how these interactions relate to technology transfer and commercialization outcomes.
 
         ### Entrepreneurial learning
 
-        I investigate how learning environments and digital strategies shape entrepreneurial competencies and outcomes, with particular interest in underrepresented entrepreneurs and under-resourced settings.
+        I examine how learning environments and digital strategies shape entrepreneurial competencies and broader economic and societal outcomes, with a particular interest in underrepresented populations and under-resourced contexts, including developing and emerging economies.
 
         ### Selected Publication
 
