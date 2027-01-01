@@ -85,3 +85,7 @@ body.page-wrapper,body{background:var(--do-paper)!important;color:var(--do-ink)!
 .do-scripture blockquote{max-width:680px;margin:0 auto;padding:0;border:0;background:none;font:italic 16px/1.65 Georgia,'Times New Roman',serif;color:var(--do-muted)}
 .do-scripture blockquote p{margin:0}
 .do-scripture figcaption{font-size:13px;color:var(--do-accent);margin-top:10px}
+
+.do-appearance{background:var(--do-paper);color:var(--do-muted);border:1px solid var(--do-line);border-radius:5px;font:400 12px/1.3 Arial,Helvetica,sans-serif;padding:5px 6px;cursor:pointer;max-width:102px}
+.do-appearance:focus-visible{outline:2px solid var(--do-accent);outline-offset:2px}
+.do-appearance option{background:var(--do-paper);color:var(--do-ink)}
