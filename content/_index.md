@@ -50,7 +50,7 @@ sections:
 
         ### Teaching Award
 
-        **Promising Young Educator Award** (2024), The PhD Project’s Management Doctoral Student Association (MDSA).
+        **Promising Young Educator Award** (2024), Management Doctoral Student Association (MDSA).
 
         ### Global Engagement
 
