@@ -1,0 +1,40 @@
+{{ define "main" }}
+{{ if .IsHome }}
+  {{ $a := hugo.Data.authors.me }}
+  <div class="do-home">
+    <section class="do-intro" id="about">
+      <aside class="do-profile">
+        {{ with resources.Get "media/authors/me.png" }}
+          <img class="do-avatar" src="{{ .RelPermalink }}" alt="{{ $a.name.display }}">
+        {{ else }}
+          <div class="do-avatar" aria-hidden="true">DO</div>
+        {{ end }}
+        <h1>{{ $a.name.display }}</h1>
+        <p class="do-role">{{ $a.role }}</p>
+        <ul class="do-affiliations">{{ range $a.affiliations }}<li><a href="{{ .url }}">{{ .name }}</a></li>{{ end }}</ul>
+        <a class="do-email" href="mailto:dzo0022@auburn.edu">Email</a>
+      </aside>
+      <div class="do-copy">
+        <h2>About</h2>
+        {{ $a.bio | .RenderString (dict "display" "block") }}
+        <div class="do-interests"><strong>Research interests:</strong> {{ delimit $a.interests " · " }}</div>
+      </div>
+    </section>
+    {{ range after 1 .Params.sections }}
+      <section class="do-section" id="{{ .id }}">
+        <h2>{{ .content.title }}</h2>
+        <div class="do-section-content">{{ .content.text | $.RenderString (dict "display" "block") }}</div>
+      </section>
+    {{ end }}
+  </div>
+{{ else if eq .RelPermalink "/education/" }}
+  <div class="do-education">
+  {{ range .Params.sections }}
+    <h2>{{ .content.title }}</h2>
+    {{ .content.text | $.RenderString (dict "display" "block") }}
+  {{ end }}
+  </div>
+{{ else }}
+  {{ partial "landing_page.html" . }}
+{{ end }}
+{{ end }}
