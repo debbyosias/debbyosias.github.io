@@ -103,3 +103,15 @@ body.page-wrapper,body{background:var(--do-paper)!important;color:var(--do-ink)!
 .do-home .do-section-content strong{font-family:inherit;font-weight:600}
 #teaching .do-section-content ul{margin:0 0 16px}
 #teaching .do-section-content li{margin:2px 0}
+
+/* Scripture: balanced measure, subtle surface and clear attribution */
+.do-home .do-scripture{width:min(100%,720px);margin:20px auto 4px;padding:26px 42px 24px;text-align:center;border:1px solid var(--do-line);border-radius:8px;background:var(--do-rose)}
+.do-home .do-scripture blockquote{max-width:570px;margin:0 auto;border:none;padding:0;color:var(--do-ink);font:italic 17px/1.72 Georgia,'Times New Roman',serif}
+.do-home .do-scripture blockquote p{margin:0}
+.do-home .do-scripture figcaption{font:600 13px/1.5 Arial,Helvetica,sans-serif;color:var(--do-accent);margin-top:13px;letter-spacing:.02em}
+@media(max-width:510px){.do-home .do-scripture{margin-top:12px;padding:21px 19px}.do-home .do-scripture blockquote{font-size:16px;line-height:1.7}}
+/* Profile contact links */
+.do-home .do-email-icon{width:27px;height:27px;border:1px solid var(--do-accent);border-radius:4px;display:grid;place-items:center;color:var(--do-accent);text-decoration:none}
+.do-home .do-email-icon:hover{background:var(--do-rose)}
+.do-email-icon svg{width:18px;height:18px;display:block}
+.do-profile .do-email-address{display:block;margin-top:9px;font:400 13px/1.5 Arial,Helvetica,sans-serif;color:var(--do-muted);overflow-wrap:anywhere}
