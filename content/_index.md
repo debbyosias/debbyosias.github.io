@@ -29,11 +29,13 @@ sections:
 
         I examine how learning environments and digital strategies shape entrepreneurial competencies and broader economic and societal outcomes, with a particular interest in underrepresented populations and under-resourced contexts, including developing and emerging economies.
 
-        ### Selected Publication
+        ### Selected Publications
 
-        Waddingham, J. A., Osias, D., & Davis, P. E. (2025). The effect of maker entrepreneur's agency and communion language on stakeholder engagement. *Journal of Business Venturing Insights, 24*, e00569.
+        Waddingham, J. A., **Osias, D.**, & Davis, P. E. (2025). The effect of maker entrepreneur's agency and communion language on stakeholder engagement. *Journal of Business Venturing Insights, 24*, e00569. [Read the article](https://doi.org/10.1016/j.jbvi.2025.e00569)
 
-        [Read the article](https://doi.org/10.1016/j.jbvi.2025.e00569)
+        **Osias, D.** (2025). Swift trust and entrepreneurial learning in resource-constrained environments: Lessons from Benin. *Academy of Management Proceedings*. [DOI](https://doi.org/10.5465/AMPROC.2025.11366poster)
+
+        **Osias, D.** (2025). Entrepreneurial resilience. In F. T. Lohrke, J. J. Cabral, & C. Frownfelter-Lohrke (Eds.), *Encyclopedia of Entrepreneurship and Digitalization*. Edward Elgar Publishing. [DOI](https://doi.org/10.4337/9781035319299.00030) · [Press Release](https://harbert.auburn.edu/news/2025/09/harbert-professor-publishing-new-book-on-digital-entrepreneurship.html)
     design:
       columns: '1'
   - block: markdown
