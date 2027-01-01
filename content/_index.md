@@ -43,7 +43,7 @@ sections:
     content:
       title: Teaching
       text: |-
-        **Auburn University**
+        ### Auburn University
 
         - MNGT 3100: Principles of Management
         - ENFB 3140: Essentials of Entrepreneurship
