@@ -151,3 +151,8 @@ body:has(.do-home .do-scripture) .preview-foot{padding-top:12px}
 #teaching .do-section-content > ul > li::first-line{font-size:16px;font-weight:500}
 #teaching .do-section-content > ul > li > strong{font-size:13px;font-weight:500;color:var(--do-muted)}
 #teaching .do-section-content > ul > li > em{margin-bottom:3px}
+
+/* Applied learning labels and course details: compact, consistent hierarchy. */
+#teaching .do-section-content > ul > li > strong{display:inline-block;margin-top:6px;font-size:13px;font-weight:500;color:var(--do-muted)}
+#teaching .do-section-content > ul > li > em:last-child{font-style:normal;margin-bottom:0}
+#teaching .do-section-content > ul > li{margin-bottom:18px}
