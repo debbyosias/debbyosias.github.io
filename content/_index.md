@@ -50,7 +50,7 @@ sections:
         Instructor
 
         - MNGT 3100: Principles of Management  
-          *Fall 2026, Spring 2024, Fall 2023, Summer 2022 (online, asynchronous)*  
+          *Fall 2026, Spring 2024, Fall 2023, Summer 2022*  
           **Applied learning**  
           NASA Technology Transfer University (T2U)  
           *Innovation Management module*
