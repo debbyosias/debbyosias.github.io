@@ -43,6 +43,8 @@ sections:
     content:
       title: Teaching
       text: |-
+        At Auburn University’s Harbert College of Business, I have taught undergraduate courses in **management and entrepreneurship** across in-person and online formats.
+
         ### Auburn University
 
         Instructor
