@@ -23,7 +23,7 @@ sections:
 
         ### Stream 1: Technology Transfer and Academic Entrepreneurship
 
-        I examine how university innovation intermediaries, particularly technology transfer offices (TTOs), use language to engage academic scientists and firms, and whether these interactions relate to technology transfer and commercialization outcomes.
+        In my job market paper, I examine how university innovation intermediaries, particularly technology transfer offices (TTOs), use language to engage stakeholders such as academic scientists and firms, and whether this language is associated with technology transfer and commercialization outcomes.
 
         ### Stream 2: Entrepreneurial Learning
 
@@ -50,9 +50,13 @@ sections:
         Instructor
 
         - MNGT 3100: Principles of Management  
-          *Fall 2026, Spring 2024, Fall 2023, Summer 2022 (online, asynchronous)*
+          *Fall 2026, Spring 2024, Fall 2023, Summer 2022 (online, asynchronous)*  
+          Selected course project: [NASA Technology Transfer University (T2U)](https://technology.nasa.gov/t2u)
         - ENFB 3140: Essentials of Entrepreneurship  
-          *Spring 2026, Spring 2025, Fall 2024*
+          *Spring 2026, Spring 2025, Fall 2024*  
+          Selected course projects: Microstartup Project and NASA Technology Transfer University (T2U)
+
+        I established the NASA Technology Transfer University (T2U) initiative at Auburn University, integrating NASA-developed technologies into management and entrepreneurship coursework.
 
         ### Teaching Award
 
