@@ -60,7 +60,7 @@ sections:
 
         ### Global Engagement
 
-        My teaching experience also includes supporting MBA strategy courses and Auburn’s Harbert Global Business Core Fast Track Program in Milan, Italy, where I supported management instruction, advised undergraduate research, and led a business strategy simulation. I also contributed to entrepreneurship training initiatives in [Benin](https://youtu.be/y9l6SZ8xdv8), working alongside government officials and mayors across seven municipalities. ([Field work in Benin photo album](https://www.flickr.com/photos/145772479@N03/albums/72177720322544461/))
+        My teaching experience extends to MBA strategy courses and Auburn’s Harbert Global Business Core Fast Track Program in Milan, Italy, where I contributed to management instruction, advised undergraduate research, and led a business strategy simulation. My global engagement also includes entrepreneurship training initiatives in [Benin](https://youtu.be/y9l6SZ8xdv8), where I collaborated with government officials and mayors across seven municipalities. ([Fieldwork in Benin photo album](https://www.flickr.com/photos/145772479@N03/albums/72177720322544461/))
     design:
       columns: '1'
   - block: markdown
