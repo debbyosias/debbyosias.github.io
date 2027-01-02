@@ -115,3 +115,14 @@ body.page-wrapper,body{background:var(--do-paper)!important;color:var(--do-ink)!
 .do-home .do-email-icon:hover{background:var(--do-rose)}
 .do-email-icon svg{width:18px;height:18px;display:block}
 .do-profile .do-email-address{display:block;margin-top:9px;font:400 13px/1.5 Arial,Helvetica,sans-serif;color:var(--do-muted);overflow-wrap:anywhere}
+
+/* Refined compact quotation and integrated profile contact */
+.do-home .do-scripture{width:min(100%,600px);margin:16px auto 4px;padding:15px 25px 13px;border-radius:6px}
+.do-home .do-scripture blockquote{max-width:520px;font-size:14px;line-height:1.64}
+.do-home .do-scripture figcaption{font-size:12px;margin-top:8px}
+@media(max-width:510px){.do-home .do-scripture{padding:14px 16px}.do-home .do-scripture blockquote{font-size:14px;line-height:1.64}}
+.do-home .do-copy .do-bio-contact{font-size:14px;line-height:1.55;color:var(--do-muted);margin:4px 0 10px}
+.do-home .do-bio-contact a{overflow-wrap:anywhere}
+.do-home .do-email-icon,.do-home .do-linkedin{width:27px;height:27px;border-radius:3px;background:#315878;border:0;color:#fff!important;display:grid;place-items:center;text-decoration:none!important}
+.do-home .do-email-icon:hover,.do-home .do-linkedin:hover{background:#26475f}
+.powered-by [data-hbx="poweredby_cta"]{display:none!important}
