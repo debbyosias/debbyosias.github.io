@@ -23,7 +23,7 @@ sections:
 
         ### Stream 1: Technology Transfer and Academic Entrepreneurship
 
-        I examine how university innovation intermediaries, particularly technology transfer offices (TTOs), use language to engage academic scientists and firms, and how these interactions relate to technology transfer and commercialization outcomes.
+        I examine how university innovation intermediaries, particularly technology transfer offices (TTOs), use language to engage academic scientists and firms, and whether these interactions relate to technology transfer and commercialization outcomes.
 
         ### Stream 2: Entrepreneurial Learning
 
