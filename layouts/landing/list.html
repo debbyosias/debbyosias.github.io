@@ -6,7 +6,7 @@
       <aside class="do-profile">
         {{ $photo := resources.Get "media/authors/me.jpg" }}
         {{ if not $photo }}{{ $photo = resources.Get "media/authors/me.png" }}{{ end }}
-        {{ with $photo }}<img class="do-avatar" src="{{ .RelPermalink }}" alt="{{ $a.name.display }}" width="164" height="164">
+        {{ with $photo }}<img class="do-avatar" src="{{ .RelPermalink }}" alt="{{ $a.name.display }}" width="184" height="184">
         {{ else }}<div class="do-avatar" aria-hidden="true">DO</div>{{ end }}
         <h1>{{ $a.name.display }}</h1>
         <p class="do-role">{{ $a.role }}</p>
