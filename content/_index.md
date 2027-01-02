@@ -51,10 +51,14 @@ sections:
 
         - MNGT 3100: Principles of Management  
           *Fall 2026, Spring 2024, Fall 2023, Summer 2022 (online, asynchronous)*  
-          **Applied learning:** NASA Technology Transfer University (T2U) within the Innovation Management module
+          **Applied learning**  
+          NASA Technology Transfer University (T2U)  
+          *Innovation Management module*
         - ENFB 3140: Essentials of Entrepreneurship  
           *Spring 2026, Spring 2025, Fall 2024*  
-          **Applied learning:** Microstartup Project · NASA Technology Transfer University (T2U)
+          **Applied learning**  
+          Microstartup Project  
+          NASA Technology Transfer University (T2U)
 
         In Fall 2026, I established the [NASA Technology Transfer University (T2U)](https://technology.nasa.gov/t2u) program at Auburn University, bringing NASA-developed technologies into the classroom to connect theory with practice.
 
