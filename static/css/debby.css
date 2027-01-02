@@ -128,7 +128,13 @@ body.page-wrapper,body{background:var(--do-paper)!important;color:var(--do-ink)!
 .powered-by [data-hbx="poweredby_cta"]{display:none!important}
 
 /* Teaching dates are secondary to the course titles. */
-#teaching .do-section-content > p > em:only-child,#teaching .do-section-content > ul > li > em{font:400 13px/1.55 Arial,Helvetica,sans-serif;color:var(--do-muted)}
-#teaching .do-section-content > p:has(> em:only-child){margin:0 0 9px}
+#teaching .do-section-content > h3:first-child + p,#teaching .do-section-content > ul > li > em{font:400 13px/1.55 Arial,Helvetica,sans-serif;color:var(--do-muted)}
+#teaching .do-section-content > h3:first-child + p{margin:0 0 9px}
 #teaching .do-section-content > ul > li{margin:0 0 9px}
 #teaching .do-section-content > ul > li > em{display:inline-block}
+
+/* Cohesive, evenly spaced contact icons with visible keyboard focus. */
+.do-home .do-social > a,.do-home .do-social > span{width:30px;height:30px;flex:0 0 30px;border-radius:3px;background:#315878;border:0;color:#fff!important;display:grid;place-items:center;text-decoration:none!important}
+.do-home .do-social > a:hover{background:#26475f}
+.do-home .do-social > a:focus-visible{outline:2px solid var(--do-accent);outline-offset:3px}
+.do-home .do-social svg{width:18px;height:18px;display:block}
