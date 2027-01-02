@@ -43,7 +43,7 @@ sections:
     content:
       title: Teaching
       text: |-
-        At Auburn University’s Harbert College of Business, I have taught undergraduate courses in **management and entrepreneurship** across in-person and online formats. My teaching experience also extends to MBA strategy courses.
+        At Auburn University’s Harbert College of Business, I have taught undergraduate courses in **management and entrepreneurship** across in-person and online formats. I also served as a graduate teaching assistant for MBA strategy courses.
 
         ### Auburn University
 
@@ -68,12 +68,10 @@ sections:
 
         ### Global Engagement
 
-        **Milan, Italy**
-
+        **Milan, Italy**  
         Through Auburn’s Harbert Global Business Core Fast Track Program, I contributed to management instruction, advised undergraduate research, and led a business strategy simulation.
 
-        **Benin, West Africa**
-
+        **Benin, West Africa**  
         I contributed to entrepreneurship training, collaborating with government officials and mayors across seven municipalities.
 
         [Fieldwork video](https://youtu.be/y9l6SZ8xdv8) · [Photo album](https://www.flickr.com/photos/145772479@N03/albums/72177720322544461/)
