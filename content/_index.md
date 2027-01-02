@@ -51,12 +51,12 @@ sections:
 
         - MNGT 3100: Principles of Management  
           *Fall 2026, Spring 2024, Fall 2023, Summer 2022 (online, asynchronous)*  
-          Selected course project: [NASA Technology Transfer University (T2U)](https://technology.nasa.gov/t2u)
+          **Course project:** NASA Technology Transfer Project (Innovation Management chapter)
         - ENFB 3140: Essentials of Entrepreneurship  
           *Spring 2026, Spring 2025, Fall 2024*  
-          Selected course projects: Microstartup Project and NASA Technology Transfer University (T2U)
+          **Course projects:** Microstartup Project · NASA Technology Transfer Project
 
-        I established the NASA Technology Transfer University (T2U) initiative at Auburn University, integrating NASA-developed technologies into management and entrepreneurship coursework.
+        In Fall 2026, I established the [NASA Technology Transfer University (T2U)](https://technology.nasa.gov/t2u) initiative at Auburn University, integrating NASA-developed technologies into coursework.
 
         ### Teaching Award
 
