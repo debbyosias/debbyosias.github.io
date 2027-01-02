@@ -70,7 +70,7 @@ sections:
       text: |-
         - [Academy of Management (AOM)](https://www.aom.org/)
         - [NSF Innovation Corps (I-Corps)](https://www.nsf.gov/funding/initiatives/i-corps)
-        - [MIT OpenCourseWare: Entrepreneurship](https://ocw.mit.edu/collections/entrepreneurship/)
+        - [MIT Open Learning](https://openlearning.mit.edu/)
         - [Content and Textual Analysis](https://www.terry.uga.edu/contentanalysis/)
     design:
       columns: '1'
