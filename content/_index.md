@@ -56,7 +56,7 @@ sections:
 
         ### Applied Learning
 
-        In Fall 2026, I established the [NASA Technology Transfer University (T2U)](https://technology.nasa.gov/t2u) program at Auburn University, bringing NASA-developed technologies into the classroom to connect theory with practice. My approach to experiential learning also includes microstartup projects in entrepreneurship courses.
+        In Fall 2026, I established the [NASA Technology Transfer University (T2U)](https://technology.nasa.gov/t2u) program at Auburn University, bringing NASA-developed technologies into the classroom to connect theory with practice. My approach to experiential learning also includes a micro startup project in my Essentials of Entrepreneurship course.
 
         ### Teaching Award
 
