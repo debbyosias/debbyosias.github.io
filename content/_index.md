@@ -45,7 +45,8 @@ sections:
       text: |-
         ### Auburn University
 
-        *Instructor 
+        Instructor
+
         - MNGT 3100: Principles of Management  
           *Fall 2026, Spring 2024, Fall 2023, Summer 2022 (online, asynchronous)*
         - ENFB 3140: Essentials of Entrepreneurship  
