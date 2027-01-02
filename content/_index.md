@@ -19,17 +19,17 @@ sections:
     content:
       title: Research
       text: |-
-        My research lies at the intersection of entrepreneurship, innovation, and learning. It consists of two complementary streams and draws on fieldwork, qualitative interviews, archival and web-based data, textual analysis, and quantitative methods.
+        My research program consists of two complementary streams. Methodologically, I draw on fieldwork, qualitative interviews, archival and web-based data, textual analysis, and quantitative methods.
 
-        ### Technology transfer and academic entrepreneurship
+        ### Stream 1: Technology Transfer and Academic Entrepreneurship
 
         I examine how university innovation intermediaries, particularly technology transfer offices (TTOs), use language to engage academic scientists and firms, and how these interactions relate to technology transfer and commercialization outcomes.
 
-        ### Entrepreneurial learning
+        ### Stream 2: Entrepreneurial Learning
 
         I examine how learning environments and digital strategies shape entrepreneurial competencies and broader economic and societal outcomes, with a particular interest in underrepresented populations and under-resourced contexts, including developing and emerging economies.
 
-        ### Selected Publications
+        ### Selected Scholarly Contributions
 
         Waddingham, J. A., **Osias, D.**, & Davis, P. E. (2025). The effect of maker entrepreneur's agency and communion language on stakeholder engagement. *Journal of Business Venturing Insights, 24*, e00569. [Read the article](https://doi.org/10.1016/j.jbvi.2025.e00569)
 
@@ -45,8 +45,12 @@ sections:
       text: |-
         ### Auburn University
 
-        - MNGT 3100: Principles of Management
-        - ENFB 3140: Essentials of Entrepreneurship
+        *Instructor · Undergraduate courses*
+
+        - MNGT 3100: Principles of Management  
+          *Fall 2026, Spring 2024, Fall 2023, Summer 2022 (online, asynchronous)*
+        - ENFB 3140: Essentials of Entrepreneurship  
+          *Spring 2026, Spring 2025, Fall 2024*
 
         ### Teaching Award
 
