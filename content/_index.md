@@ -68,9 +68,10 @@ sections:
     content:
       title: Resources
       text: |-
-        - [Content and Textual Analysis](https://www.terry.uga.edu/contentanalysis/)
-        - [MIT OpenCourseWare: Entrepreneurship](https://ocw.mit.edu/collections/entrepreneurship/)
+        - [Academy of Management (AOM)](https://www.aom.org/)
         - [NSF Innovation Corps (I-Corps)](https://www.nsf.gov/funding/initiatives/i-corps)
+        - [MIT OpenCourseWare: Entrepreneurship](https://ocw.mit.edu/collections/entrepreneurship/)
+        - [Content and Textual Analysis](https://www.terry.uga.edu/contentanalysis/)
     design:
       columns: '1'
 ---
