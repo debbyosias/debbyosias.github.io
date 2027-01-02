@@ -2,6 +2,7 @@
 <script>
 (function(){
   function init(){
+    document.querySelectorAll('[data-hbx="poweredby_cta"]').forEach(function(link){link.remove();});
     const button=document.querySelector('#site-header .theme-toggle');
     if(!button)return;
     const select=document.createElement('select');
