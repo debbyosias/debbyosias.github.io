@@ -45,8 +45,7 @@ sections:
       text: |-
         ### Auburn University
 
-        *Instructor · Undergraduate courses*
-
+        *Instructor 
         - MNGT 3100: Principles of Management  
           *Fall 2026, Spring 2024, Fall 2023, Summer 2022 (online, asynchronous)*
         - ENFB 3140: Essentials of Entrepreneurship  
@@ -54,7 +53,7 @@ sections:
 
         ### Teaching Award
 
-        **Promising Young Educator Award** (2024), Management Doctoral Student Association (MDSA).
+        **Promising Young Educator Award** (2024), Management Doctoral Student Association (MDSA)
 
         ### Global Engagement
 
